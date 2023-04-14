@@ -3,7 +3,7 @@ https://www.arduino.cc/en/software
 
 2. ESP32 연결
 파일 > 환경설정 > Additional boards managers URLs 에아래 URL 붙여넣기
- ![]((https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json))
+ (https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json)
 
 3. esp32 설치 -> esp32 연결
 (툴>보드>ESP32>해당 ESP32종류 확인 후 설정)
